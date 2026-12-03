@@ -1,0 +1,14 @@
+{
+  "build_script": "tsc --noEmit && vite build",
+  "gameplay_or_asset_changes": false,
+  "lockfile": "pnpm-lock.yaml",
+  "mode": "native_source_build",
+  "repository": "ReyesLiong/flappy-bob",
+  "schema_version": 1,
+  "source_changes": [
+    ".packaging/plan.json"
+  ],
+  "status": "ready",
+  "upstream_code_executed_locally": false,
+  "upstream_sha": "ca115c90c81b78e5b7a4ce99c02a1c57714c74d3"
+}
